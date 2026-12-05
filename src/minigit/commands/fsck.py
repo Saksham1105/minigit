@@ -124,9 +124,7 @@ def _check_refs(repo: Repository, objects: dict[str, tuple[str, bytes]], errors:
             if target is None:
                 errors.append(f"error: ref {prefix}/{name}: points to missing object {target_sha}")
             elif require_commit and target[0] != "commit":
-                errors.append(
-                    f"error: ref {prefix}/{name}: points to {target[0]}, expected commit"
-                )
+                errors.append(f"error: ref {prefix}/{name}: points to {target[0]}, expected commit")
 
     head_file = repo.gitdir / "HEAD"
     if head_file.is_file():

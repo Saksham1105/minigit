@@ -7,7 +7,6 @@ from minigit.objects import (
     Signature,
     object_path,
     read_commit,
-    read_object,
     write_object,
 )
 from minigit.refs import head_commit, set_head, update_ref
